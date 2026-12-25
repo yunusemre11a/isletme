@@ -1,0 +1,2 @@
+# isletme
+Depo işetme 
