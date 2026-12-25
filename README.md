@@ -1,2 +1,2 @@
 # isletme
-Depo işetme 
+Depo işletme 
